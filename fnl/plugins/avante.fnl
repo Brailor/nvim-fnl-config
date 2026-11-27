@@ -14,6 +14,7 @@
                      "stevearc/dressing.nvim"
                      "folke/snacks.nvim"
                      "nvim-tree/nvim-web-devicons"
+                     (tx "ColinKennedy/mega.cmdparse" {:dependencies ["ColinKennedy/mega.logging"]})
                      (tx "MeanderingProgrammer/render-markdown.nvim" { :opts  { :file_types  ["markdown" "Avante"] } :ft  [ "markdown""Avante" ] }) 
                       ] 
     :opts {
