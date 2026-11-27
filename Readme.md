@@ -6,4 +6,4 @@
 - [x] configure Harpoon keybindings
 - [x] configure LSP (go to definition etc) keybindings
 - [x] configure theme
-- [] migrate to harpoon version 2
+- [x] migrate to harpoon version 2
