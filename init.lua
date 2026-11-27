@@ -24,7 +24,7 @@ require("lazy").setup({
 }, {})
 
 -- catppuccin-latte, catppuccin-frappe, catppuccin-macchiato, catppuccin-mocha
-vim.cmd.colorscheme("catppuccin")
+vim.cmd.colorscheme("catppuccin-frappe")
 
 -- Set highlight on search
 vim.o.hlsearch = false

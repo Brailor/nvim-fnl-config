@@ -10,4 +10,4 @@
 		:section-separators ""
 	}
     }
-    })
+})
